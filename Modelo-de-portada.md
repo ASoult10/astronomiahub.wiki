@@ -28,4 +28,4 @@
 
 ## Enlace a la documentación
 
-* [Enlace a la documentación principal] (https://github.com/) 
+* Enlace a la documentación principal (https://github.com/ASoult10/astronomiahub/wiki/Documento-del-proyecto) 
