@@ -20,7 +20,7 @@
 | [Valencia Toscano, David](https://github.com/Davidvt04) | 10 |
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/loquesea) 
+* [repositorio de código](https://github.com/ASoult10/astronomiahub) 
 * [sistema desplegado](https://loquesea.com.es) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
