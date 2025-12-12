@@ -1,5 +1,5 @@
 # AstronomiaHub
-* grupo 1, 2 y 3 
+* Grupo 1, 2 y 3 
 * Curso escolar: 2025/2026
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del equipo
@@ -20,10 +20,10 @@
 | [Valencia Toscano, David](https://github.com/Davidvt04) | 10 |
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/ASoult10/astronomiahub) 
-* [sistema desplegado](https://uvlhub-alesoutos.onrender.com/) 
-* [sistema desplegado en preproducción](https://astronomiahub-development.onrender.com/) 
-* [imagen de docker](https://loqueseadeinteres.org) 
+* [Repositorio de código](https://github.com/ASoult10/astronomiahub) 
+* [Sistema desplegado](https://uvlhub-alesoutos.onrender.com/) 
+* [Sistema desplegado en preproducción](https://astronomiahub-development.onrender.com/) 
+* [Imagen de docker](https://loqueseadeinteres.org) 
 * [Codacy](https://app.codacy.com/gh/ASoult10/astronomiahub/dashboard) 
 
 ## Enlace a la documentación
