@@ -21,10 +21,10 @@
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/ASoult10/astronomiahub) 
-* [sistema desplegado](https://loquesea.com.es) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [sistema desplegado](https://uvlhub-alesoutos.onrender.com/) 
+* [sistema desplegado en preproducción](https://astronomiahub-development.onrender.com/) 
+* [imagen de docker](https://loqueseadeinteres.org) 
+* [Codacy](https://app.codacy.com/gh/ASoult10/astronomiahub/dashboard) 
 
 ## Enlace a la documentación
 
