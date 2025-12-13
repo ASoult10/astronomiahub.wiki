@@ -38,6 +38,33 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 
+## Trabajo realizado por cada miembro
+En esta sección se detalla de manera individualizada la contribución de cada integrante del equipo al desarrollo del proyecto AstronomiaHub.
+### María del Pino Pérez Domínguez
+
+### Óscar Menéndez Márquez
+
+### Iván Fernández Limárquez
+
+### Lucía Ponce García de Sola
+
+### David Valencia Toscano
+
+### Eloy Sancho Cebrero
+
+### Cynthia Castaño Juan
+
+### Julio García Barrena
+
+### Iana Miranda Caramé
+
+### Macarena Pereira Campos
+
+### Laura Pérez Franco
+
+### Alejandro Soult Toscano
+
+
 # Resumen Ejecutivo
 
 ## UVLHub: Plataforma de Gestión y Compartición de Datasets Científicos
