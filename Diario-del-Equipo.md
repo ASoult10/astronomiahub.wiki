@@ -1,38 +1,163 @@
-Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/).
+# Diario del Equipo
 
-Es importante que no haga un diario con todas las decisiones que tome, solo incluya las que sean de interés para el desarrollo del proyecto en equipo
+Universidad de Sevilla  
+Escuela Técnica Superior de Ingeniería Informática  
 
-# Nombre del proyecto, por ejemplo: salmorejo-hub
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1, 2 o 3 según corresponda)
-* Curso escolar: 2024/2025
-* Asignatura: Evolución y gestión de la configuración
-## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+---
 
-# Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+## AstronomiaHub
 
-# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2024-01
-(_usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto_)
-* Asistentes: A, B, C
-* Acuerdos tomados:
-  * Acuerdo 2024-01-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2024-01-NN: redacción del acuerdo
+- **Curso Escolar:** 2025/2026  
+- **Asignatura:** Evolución y Gestión de la Configuración  
+- **Tutor/a:** Belén Ramos  
 
-## ACTA 2024-02
-* Asistentes: A, B, C
-* Acuerdos tomados:
-  * Acuerdo 2024-02-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2024-02-NN: redacción del acuerdo
+---
+
+## Organización del Equipo
+
+El equipo de trabajo se divide en **dos grupos independientes**.  
+Las reuniones se han realizado siempre dentro de cada grupo, **sin reuniones conjuntas**, debido a la organización del proyecto.
+
+### Grupo 1
+
+- María del Pino Pérez Domínguez  
+- Óscar Menéndez Márquez  
+- Iván Fernández Limárquez  
+- Lucía Ponce García de Sola  
+- David Valencia Toscano  
+- Eloy Sancho Cebrero  
+
+### Grupo 2
+
+- Cynthia Castaño Juan  
+- Julio García Barrena  
+- Iana Miranda Caramé  
+- Macarena Pereira Campos  
+- Laura Pérez Franco  
+- Alejandro Soult Toscano  
+
+---
+
+## Resumen de Reuniones
+
+### Grupo 1
+- **Total de reuniones:** 4  
+- **Reuniones presenciales:** 2 (M1, M2)  
+- **Reuniones no presenciales:** 2  
+
+### Grupo 2
+- **Total de reuniones:** 4  
+- **Reuniones presenciales:** 2 (M1, M2)  
+- **Reuniones no presenciales:** 2  
+
+> Las reuniones no presenciales se realizaron de forma telemática para seguimiento del trabajo y resolución de dudas técnicas.
+
+---
+
+## Actas de Reuniones – Grupo 1
+
+### ACTA G1-M1 — Revisión Inicial (Presencial)
+
+- **Fecha:** 17 de octubre de 2025  
+- **Hora:** 11:40  
+- **Asistentes:** Todos los miembros del Grupo 1  
+
+**Acuerdos tomados:**
+- **G1-M1-01:** Revisar el alcance del proyecto y los objetivos establecidos.
+- **G1-M1-02:** Definir la estructura del repositorio y normas de versionado.
+- **G1-M1-03:** Repartir responsabilidades iniciales entre los miembros del grupo.
+
+---
+
+### ACTA G1-01 — Reunión de Seguimiento (No Presencial)
+
+- **Fecha:** 24 de octubre de 2025  
+- **Modalidad:** Online  
+- **Asistentes:** Todos los miembros del Grupo 1  
+
+**Acuerdos tomados:**
+- **G1-01-01:** Revisar el progreso individual de las tareas asignadas.
+- **G1-01-02:** Resolver dudas técnicas surgidas durante la implementación.
+- **G1-01-03:** Ajustar la planificación interna del grupo.
+
+---
+
+### ACTA G1-M2 — Revisión Intermedia (Presencial)
+
+- **Fecha:** 7 de noviembre de 2025  
+- **Hora:** 11:40  
+- **Asistentes:** Todos los miembros del Grupo 1  
+
+**Acuerdos tomados:**
+- **G1-M2-01:** Evaluar el estado actual del proyecto frente a los requisitos.
+- **G1-M2-02:** Identificar incidencias técnicas y acordar acciones correctivas.
+- **G1-M2-03:** Validar los avances realizados hasta la fecha.
+
+---
+
+### ACTA G1-02 — Reunión Técnica (No Presencial)
+
+- **Fecha:** 14 de noviembre de 2025  
+- **Modalidad:** Online  
+- **Asistentes:** Todos los miembros del Grupo 1  
+
+**Acuerdos tomados:**
+- **G1-02-01:** Revisar detalles técnicos pendientes de implementación.
+- **G1-02-02:** Coordinar tareas antes de futuras revisiones.
+- **G1-02-03:** Verificar el correcto funcionamiento de los elementos desarrollados.
+
+---
+
+## Actas de Reuniones – Grupo 2
+
+### ACTA G2-M1 — Revisión Inicial (Presencial)
+
+- **Fecha:** 17 de octubre de 2025  
+- **Hora:** 11:40  
+- **Asistentes:** Todos los miembros del Grupo 2  
+
+**Acuerdos tomados:**
+- **G2-M1-01:** Analizar los objetivos generales del proyecto.
+- **G2-M1-02:** Establecer la organización interna y el flujo de trabajo.
+- **G2-M1-03:** Asignar tareas iniciales a los miembros del grupo.
+
+---
+
+### ACTA G2-01 — Reunión de Coordinación (No Presencial)
+
+- **Fecha:** 25 de octubre de 2025  
+- **Modalidad:** Online  
+- **Asistentes:** Todos los miembros del Grupo 2  
+
+**Acuerdos tomados:**
+- **G2-01-01:** Revisar el avance de las tareas asignadas.
+- **G2-01-02:** Compartir problemas detectados durante el desarrollo.
+- **G2-01-03:** Ajustar prioridades del grupo.
+
+---
+
+### ACTA G2-M2 — Revisión Intermedia (Presencial)
+
+- **Fecha:** 7 de noviembre de 2025  
+- **Hora:** 11:40  
+- **Asistentes:** Todos los miembros del Grupo 2  
+
+**Acuerdos tomados:**
+- **G2-M2-01:** Evaluar el progreso del proyecto respecto a la planificación.
+- **G2-M2-02:** Detectar posibles mejoras técnicas.
+- **G2-M2-03:** Validar el trabajo realizado hasta el momento.
+
+---
+
+### ACTA G2-02 — Reunión Técnica (No Presencial)
+
+- **Fecha:** 15 de noviembre de 2025  
+- **Modalidad:** Online  
+- **Asistentes:** Todos los miembros del Grupo 2  
+
+**Acuerdos tomados:**
+- **G2-02-01:** Revisar aspectos técnicos pendientes.
+- **G2-02-02:** Coordinar próximas tareas del grupo.
+- **G2-02-03:** Preparar el trabajo de cara a futuras revisiones.
+
+---
