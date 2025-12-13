@@ -16,7 +16,7 @@
 | [Pérez Franco, Laura](https://github.com/Lauperfra) | [1-10] |
 | [Ponce García de Sola, Lucía](https://github.com/luciaponce-us) | [1-10] |
 | [Sancho Cebrero, Eloy](https://github.com/Eloy-SC) | [1-10] |
-| [Soult Toscano, Alejandro](https://github.com/ASoult10) | [1-10] |
+| [Soult Toscano, Alejandro](https://github.com/ASoult10) | 10 |
 | [Valencia Toscano, David](https://github.com/Davidvt04) | 10 |
 
 ## Enlaces de interés:
