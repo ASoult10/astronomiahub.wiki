@@ -105,7 +105,125 @@ Infraestructura CI/CD con GitHub Actions ejecutando tests automáticamente. Conf
 
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+
+Astronomiahub es una plataforma web colaborativa orientada a la gestión, almacenamiento, consulta y publicación de datos astronómicos y modelos científicos. El sistema nace como un fork del proyecto UVLHub, adaptando y extendiendo su arquitectura para responder a las necesidades específicas de la comunidad astronómica, con especial énfasis en la interoperabilidad, la ciencia abierta y la facilidad de despliegue y mantenimiento.
+
+A continuación, se describe el sistema desde un punto de vista funcional y arquitectónico, detallando sus componentes, su relación con otros subsistemas y los cambios desarrollados respecto al proyecto original.
+
+**Descripción funcional**
+
+1. **Objetivo general**
+El objetivo principal de Astronomiahub es proporcionar un entorno centralizado donde los usuarios puedan:
+
+Subir, almacenar y compartir datasets astronómicos y modelos científicos.
+Consultar, filtrar y descargar datos de interés.
+Publicar datasets en repositorios de ciencia abierta (como Zenodo) para obtener DOI y facilitar la citación.
+Gestionar usuarios, permisos y roles para fomentar la colaboración y la curación de datos.
+
+2. **Flujos funcionales principales**
+2.1. Gestión de usuarios
+El sistema permite el registro y autenticación de usuarios, así como la gestión de perfiles y roles. Los usuarios pueden ser administradores, curadores o usuarios estándar, cada uno con diferentes permisos sobre la plataforma. Los administradores gestionan la configuración global y los curadores validan y enriquecen los datasets subidos por otros usuarios.
+
+2.2. Subida y gestión de datasets
+Los usuarios pueden crear nuevos datasets, asociarles metadatos (título, autores, descripción, palabras clave, fecha de observación, etc.) y subir archivos en distintos formatos (JSON, CSV, FITS, etc.). Cada dataset puede contener múltiples archivos y observaciones astronómicas, permitiendo una organización flexible y detallada de la información.
+
+2.3. Visualización y exploración de datos
+La plataforma ofrece herramientas de búsqueda y filtrado avanzadas para explorar los datasets disponibles. Los usuarios pueden visualizar detalles de cada dataset, acceder a los archivos individuales (hubfiles), consultar los metadatos asociados y descargar los datos en distintos formatos.
+
+2.4. Publicación y preservación
+Astronomiahub integra mecanismos para la publicación automática de datasets en Zenodo, permitiendo la obtención de un DOI y la sincronización de metadatos y archivos con repositorios de ciencia abierta. Esto facilita la preservación a largo plazo y la citación académica de los datos.
+
+2.5. Métricas y seguimiento
+El sistema registra estadísticas de uso, como número de descargas, visualizaciones y datasets publicados, proporcionando métricas útiles tanto para los usuarios como para los administradores y curadores.
+
+2.6. Testing y calidad
+Se han implementado pruebas unitarias y de integración para garantizar la calidad y robustez del sistema, así como flujos de integración continua para facilitar el desarrollo colaborativo.
+
+**Descripción arquitectónica y técnica**
+1. **Arquitectura general**
+Astronomiahub sigue una arquitectura modular basada en el framework Flask (Python), que facilita la separación de responsabilidades y la escalabilidad del sistema. La estructura de carpetas refleja esta modularidad, agrupando los distintos dominios funcionales en módulos independientes.
+
+1.1. Backend
+Framework principal: Flask, que proporciona la base para la gestión de rutas, controladores y lógica de negocio.
+ORM: SQLAlchemy, utilizado para la gestión de la persistencia de datos y la abstracción de la base de datos relacional (MariaDB/MySQL).
+Migraciones: Alembic, para la gestión de cambios en el esquema de la base de datos.
+Servicios externos: Integración con Zenodo para la publicación de datasets y obtención de DOI; integración con FlamaPy para el análisis de modelos científicos.
+
+1.2. Frontend
+Plantillas: Jinja2, que permite la generación dinámica de páginas HTML a partir de los datos proporcionados por el backend.
+Estilos: Bootstrap y CSS personalizado para una interfaz moderna y responsiva.
+Interactividad: JavaScript para la gestión de formularios, validaciones y componentes interactivos.
+
+1.3. Persistencia y almacenamiento
+Base de datos: MariaDB/MySQL, gestionada mediante SQLAlchemy y Alembic.
+Almacenamiento de archivos: Los archivos subidos por los usuarios se almacenan en el sistema de archivos del servidor, organizados por usuario y dataset.
+
+1.4. Despliegue y orquestación
+Contenedores: Docker, utilizado para encapsular la aplicación y sus dependencias, facilitando el despliegue en distintos entornos.
+Orquestación: Docker Compose, con archivos específicos para desarrollo, producción y despliegue con SSL.
+Scripts de utilidades: Scripts bash para la inicialización de la base de datos, actualización de contenedores, renovación de certificados SSL, etc.
+
+2. **Componentes principales y su relación**
+
+2.1. Módulos funcionales
+app/modules/dataset: Gestión de datasets, incluyendo creación, edición, visualización y publicación.
+app/modules/hubfile: Gestión de archivos individuales asociados a datasets.
+app/modules/auth: Gestión de usuarios, autenticación y roles.
+app/modules/zenodo: Integración con el servicio Zenodo para la publicación de datasets.
+app/modules/profile: Gestión de perfiles de usuario y preferencias.
+app/modules/public: Vistas públicas y exploración de datasets.
+app/modules/admin: Funcionalidades administrativas y de gestión global.
+
+2.2. Relación entre componentes
+Los usuarios pueden crear y gestionar datasets, que a su vez contienen hubfiles y observaciones.
+Los datasets pueden ser publicados en Zenodo para obtener un DOI.
+El frontend consume los endpoints del backend y renderiza la información mediante plantillas y componentes interactivos.
+Los scripts y utilidades facilitan la gestión y el despliegue del sistema en distintos entornos.
+
+2.3. Seguridad y control de acceso
+El sistema implementa control de acceso basado en roles, asegurando que solo los usuarios autorizados puedan realizar determinadas acciones (por ejemplo, solo los curadores pueden validar datasets, solo los administradores pueden modificar la configuración global).
+
+2.4. Testing y calidad
+Se han implementado pruebas unitarias y de integración utilizando Pytest y Selenium.
+Se han definido workflows de integración continua para la ejecución automática de tests y la verificación de la calidad del código.
+
+**Cambios desarrollados respecto al proyecto original (UVLHub)**
+
+A continuación se enumeran explícitamente los cambios desarrollados en Astronomiahub respecto al proyecto original UVLHub, basados en el análisis de issues, pull requests y commits:
+
+1. **Corrección de errores (bugfixes)**
+
+Solución de errores en el formulario de edición de curadores de datasets, permitiendo una gestión más robusta de los permisos y roles.
+Corrección de errores de renderizado en la visualización de datasets sin etiquetas (tags), mejorando la experiencia de usuario y evitando fallos en la interfaz.
+Arreglos en la configuración de Docker y docker-compose para permitir el despliegue en producción, incluyendo soporte para SSL y compatibilidad con distintos entornos.
+Mejoras en la robustez del despliegue Docker, facilitando la actualización y el mantenimiento del sistema.
+
+2. **Mejoras de configuración y despliegue**
+
+Adaptación y corrección de los archivos Docker y docker-compose para facilitar el despliegue en entornos de desarrollo, producción y con SSL.
+Creación de scripts específicos para la inicialización de la base de datos, la actualización de contenedores y la gestión de certificados SSL.
+Documentación detallada de los pasos de despliegue y configuración, facilitando la replicabilidad y el mantenimiento del sistema.
+
+3. **Refactorizaciones y organización**
+
+Reestructuración de la documentación y las tareas para clarificar el flujo de trabajo y la colaboración entre desarrolladores.
+Mejor organización de las tareas y asignación de prioridades y dificultades, facilitando la gestión del proyecto y la planificación de nuevas funcionalidades.
+
+4. **Ampliación de la documentación**
+
+Inclusión de resúmenes ejecutivos y visión global del proceso de desarrollo, facilitando la comprensión del sistema por parte de nuevos colaboradores y usuarios.
+Documentación de los cambios realizados, las decisiones de diseño y los flujos de trabajo implementados.
+
+5. **Testing y verificación**
+
+Implementación de nuevas pruebas unitarias y de integración para verificar el correcto funcionamiento de las nuevas funcionalidades y correcciones.
+Issues dedicadas a la verificación y pruebas de nuevas funcionalidades, como la creación y edición de datasets.
+
+4.6. **Mejoras menores y planificación**
+
+Ajustes en la gestión de etiquetas y prioridades en las issues, facilitando la organización y el seguimiento de las tareas.
+Planificación de tareas no previstas inicialmente para responder a necesidades emergentes durante el desarrollo.
+ 
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
