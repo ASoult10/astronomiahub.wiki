@@ -104,13 +104,13 @@ Estrategia multinivel con tests unitarios (pytest), integración, end-to-end con
 Infraestructura CI/CD con GitHub Actions ejecutando tests automáticamente. Configuración Docker completa con docker-compose para múltiples entornos. Migraciones con Alembic y seeders automatizados para datos de prueba.
 
 
-## Descripción del sistema (1.500 palabras aproximadamente)
+## Descripción del sistema
 
 AstronomiaHub es una plataforma web colaborativa orientada a la gestión, almacenamiento, consulta y publicación de datos astronómicos y modelos científicos. El sistema nace como un fork del proyecto UVLHub, reutilizando su base arquitectónica y funcional, pero adaptándola y extendiéndola para responder a las necesidades específicas del dominio astronómico.
 
 Mientras que UVLHub está centrado en la gestión de modelos de variabilidad del software, AstronomiaHub reorienta el sistema hacia la gestión de datasets científicos astronómicos, incorporando metadatos propios de este dominio y flujos de trabajo alineados con las prácticas habituales de la investigación científica. A continuación, se describe el sistema desde un punto de vista funcional y arquitectónico, detallando sus componentes principales, su relación con otros subsistemas y los cambios desarrollados respecto al proyecto original.
 
-#Descripción funcional
+### Descripción funcional
 
 Desde el punto de vista funcional, AstronomiaHub proporciona un entorno centralizado en el que investigadores, estudiantes y otros usuarios pueden subir, gestionar, explorar y publicar datasets astronómicos, facilitando su reutilización y citación académica.
 
@@ -148,7 +148,7 @@ Para facilitar el desarrollo y las pruebas, el sistema incorpora el módulo fake
 
 El sistema registra métricas básicas de uso, como descargas y datasets publicados, proporcionando información útil tanto para los usuarios como para los administradores. Además, se han implementado mecanismos de testing e integración continua para garantizar la calidad y robustez del sistema a lo largo de su evolución.
 
-#Descripción arquitectónica y técnica
+### Descripción arquitectónica y técnica
 
 **Backend**
 
@@ -168,7 +168,7 @@ Los metadatos se almacenan en la base de datos relacional, mientras que los arch
 
 AstronomiaHub está preparado para su despliegue mediante Docker, lo que permite encapsular la aplicación y sus dependencias en contenedores reproducibles. El proyecto incluye además scripts de utilidad para tareas habituales como la inicialización de la base de datos, la actualización de contenedores y la gestión de certificados, simplificando el mantenimiento del sistema.
 
-#Componentes principales y relaciones
+### Componentes principales y relaciones
 
 El sistema se estructura en módulos funcionales bien definidos, entre los que destacan los módulos de gestión de datasets, archivos (hubfiles), autenticación, perfiles de usuario, vistas públicas, administración e integración con Zenodo. Estos módulos interactúan entre sí de forma coordinada: los usuarios crean datasets, los datasets contienen archivos, y estos pueden ser publicados en repositorios externos.
 
@@ -176,7 +176,7 @@ El frontend consume los endpoints del backend y presenta la información al usua
 
 La seguridad se gestiona mediante un control de acceso basado en roles, asegurando que solo los usuarios autorizados puedan realizar determinadas acciones críticas.
 
-#Cambios desarrollados respecto a UVLHub
+### Cambios desarrollados respecto a UVLHub
 
 AstronomiaHub introduce una serie de cambios significativos respecto al proyecto original UVLHub. En primer lugar, se ha producido una adaptación del dominio, sustituyendo la gestión de modelos de variabilidad por la gestión de datasets astronómicos y sus metadatos específicos.
 
