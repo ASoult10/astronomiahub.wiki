@@ -10,7 +10,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 [Miranda Caramé, Iana](https://github.com/ianamiranda) | 50 | 27 | +800 | 29 | 7 | Rate Limiting en Login | L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
+[Pereira Campos, Macarena](https://github.com/macpercam15) | 52 | 28 | +1200 | 41 | 10 | Creación de roles para distintos permisos en la app | M |
 [Fernandez Limarquez, Iván](https://github.com/Izshin) | 51| 20| +1000| 31| 5| Sistema de recomendación de datasets | H |
 [Pérez Domínguez, María del Pino](https://github.com/mpino24) | 50 | 41| +800 | 15| 5 | Comentarios en datasets| L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
@@ -40,6 +40,8 @@ La integración entre ambos equipos se ha llevado a cabo mediante un monorreposi
 
 Las actividades de carácter grupal se han distribuido de manera equilibrada entre los dos equipos, garantizando una participación activa y conjunta en el conjunto global del proyecto. La comunicación entre equipos se ha desarrollado de forma abierta y bidireccional, manteniendo un contacto continuo entre todos los miembros con el objetivo de asegurar una coordinación eficaz y alineada con los objetivos comunes.
 
+Además, la tarea de Admin Roles de AstronomiaHub-2 ha dependido de otras actividades de AstronomiaHub-1, como por ejemplo de la WI relacionada con los datasets realizada por un integrante de AstronomiaHub-1.
+
 ## Trabajo realizado por cada miembro
 En esta sección se detalla de manera individualizada la contribución de cada integrante del equipo al desarrollo del proyecto AstronomiaHub.
 ### María del Pino Pérez Domínguez
@@ -65,6 +67,7 @@ Además de mi workitem de creación de API keys, he implementado el CD en desarr
 ### Iana Miranda Caramé
 
 ### Macarena Pereira Campos
+Además de la implementación de mi work item de roles para la aplicación, he colaborado en la implementación de CD y me he encargado de redactar la Visión Global de la documentación. Asimismo, me he ocupado de corregir pequeños bugfixes de la aplicación.
 
 ### Laura Pérez Franco
 
