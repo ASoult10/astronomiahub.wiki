@@ -224,10 +224,25 @@ La intención es permitir excepciones justificadas que no comprometan la robuste
 
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+El desarrollo de AstronomiaHub se ha llevado a cabo siguiendo un proceso iterativo e incremental, alineado con los principios de las metodologías ágiles y adaptado al contexto académico del proyecto. Desde el inicio, el objetivo principal ha sido construir una plataforma funcional, extensible y de calidad, manteniendo un equilibrio entre la entrega continua de valor, la coordinación entre equipos y la aplicación de buenas prácticas de ingeniería del software.
+El proyecto parte de un fork de UVLHub, lo que ha condicionado el proceso de desarrollo desde una perspectiva evolutiva. En lugar de partir de cero, el equipo ha tenido que comprender una base de código existente, adaptarla a un nuevo dominio (astronomía) y extenderla con nuevas funcionalidades. Esto ha implicado una fase inicial de análisis técnico y funcional, en la que se revisó la arquitectura existente, los módulos principales y los flujos de trabajo del sistema original, identificando qué componentes podían reutilizarse directamente y cuáles requerían modificaciones profundas.
 
-### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+### Organización del trabajo y planificación
+El trabajo se ha organizado mediante un tablero Kanban compartido en GitHub Projects, utilizado por ambos equipos (AstronomiaHub-1 y AstronomiaHub-2) al trabajar sobre un único monorrepositorio. Este enfoque ha facilitado la visibilidad global del estado del proyecto, permitiendo identificar rápidamente tareas pendientes, en progreso o finalizadas, así como dependencias entre work items de distintos miembros y equipos.
+Las funcionalidades se han desglosado en issues claramente definidas, asociadas a work ítems, testing u otras tareas no planificadas. Cada issue incluía una descripción del objetivo, criterios de aceptación y, cuando era necesario, referencias a partes concretas del código o la documentación. Esto ha permitido repartir el trabajo de forma equilibrada y minimizar solapamientos, a la vez que facilitaba el seguimiento del progreso y la revisión posterior.
+El uso de ramas ha seguido una estrategia sencilla pero efectiva. Cada cambio se desarrollaba en una rama específica creada a partir de trunk, manteniendo main como rama estable destinada a versiones verificadas. Este flujo ha permitido integrar cambios de manera progresiva, reduciendo conflictos y asegurando que el código en producción pasara siempre por el pipeline de integración continua.
+
+### Desarrollo e implementación técnica
+Durante la fase de implementación, cada miembro ha trabajado en su work item de forma relativamente autónoma, pero siempre bajo un marco común de estándares.
+A nivel de control de versiones, GitHub ha sido la herramienta central. Los commits se han realizado con mensajes descriptivos, reflejando el propósito del cambio y facilitando la trazabilidad. Las pull requests han servido como mecanismo de revisión informal, permitiendo detectar errores tempranos, discutir decisiones técnicas y mantener una coherencia global en el código.
+
+### Integración continua y aseguramiento de la calidad
+Uno de los pilares del proceso de desarrollo ha sido la integración continua. Cada push a ramas relevantes activaba automáticamente los workflows de GitHub Actions, ejecutando tests, análisis estático y comprobaciones de formato. Herramientas como pytest y Bandit han permitido detectar errores funcionales y vulnerabilidades de seguridad antes de que los cambios llegaran a ramas estables.
+Este enfoque ha fomentado una cultura de calidad desde el desarrollo, obligando a que los cambios cumplieran unos mínimos técnicos antes de ser integrados. Además, la resolución de advertencias y errores reportados por estas herramientas ha contribuido a mejorar la robustez general del sistema, como se refleja en la corrección de vulnerabilidades medias relacionadas con timeouts y llamadas HTTP.
+
+### Despliegue continuo y puesta en producción
+El proceso de despliegue se ha automatizado mediante pipelines de CD, que permiten llevar los cambios desde el repositorio hasta los entornos desplegados en Render de forma controlada.
+Cada despliegue implicaba la construcción de nuevas imágenes y la verificación de que la aplicación arrancaba correctamente. Este proceso ha reducido significativamente los errores derivados de configuraciones inconsistentes y ha facilitado la evolución continua del sistema.
 
 ### Ejercicio de propuesta de cambio
 #### Ejercicio para AstronomíaHub 1:
