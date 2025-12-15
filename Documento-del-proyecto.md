@@ -6,7 +6,7 @@ A lo largo del documento se describen los principales aspectos del proyecto, inc
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificultad
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- | 
-[Castaño Juan, Cynthia](https://github.com/cyncasjua) | 52 | XX | +1000 | ZZ | II | Descripción breve | H/M/L |
+[Castaño Juan, Cynthia](https://github.com/cyncasjua) | 53 | 53 | +1000 | 25 | II | Creación de API Key | M |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
