@@ -13,7 +13,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 [Pérez Franco, Laura](https://github.com/Lauperfra) | 50 | 17 | +700 | 18 | 13 | Recuperación de contraseña | L |
 [Fernandez Limarquez, Iván](https://github.com/Izshin) | 51| 20| +1000| 31| 5| Sistema de recomendación de datasets | H |
 [Pérez Domínguez, María del Pino](https://github.com/mpino24) | 50 | 41| +800 | 15| 5 | Comentarios en datasets| L |
-[Ponce García de Sola, Lucía](https://github.com/luciaponce-us) | 50 | 30 | +3485 | 83 | 5 | Ver perfiles de usuario | L |
+[Ponce García de Sola, Lucía](https://github.com/luciaponce-us) | 50 | 30 | +1990 | 83 | 5 | Ver perfiles de usuario | L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Sancho Cebrero, Eloy](https://github.com/Eloy-SC) | 50 | 15 | +800 | 17 | 6 | Búsqueda avanzada de datasets | M |
 [Valencia Toscano, David](https://github.com/Davidvt04) | 55 | 82 | +700 | 25| 10 | Área personal para guardar modelos | M |
