@@ -47,7 +47,7 @@ Además de mi Work Item, he estado trabajando junto con David en la issue grupal
 ### Óscar Menéndez Márquez
 
 ### Iván Fernández Limárquez
-Yo he hecho mi workitem, arreglado problemas medium que reportaba bandit relacionados a los timeout y he redactado el resumen ejecutivo.
+Yo he hecho mi work item, arreglado problemas medium que reportaba bandit relacionados a los timeout y he redactado el resumen ejecutivo, cambié un poco los seeder para que se pudiera probar mi work item.
 ### Lucía Ponce García de Sola
 
 ### David Valencia Toscano
