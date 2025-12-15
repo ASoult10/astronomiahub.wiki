@@ -35,6 +35,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
 * [AstronomiaHub-1]
 * [AstronomiaHub-2]
+
 La integración entre ambos equipos se ha llevado a cabo mediante un monorrepositorio, de modo que los doce miembros del proyecto han trabajado sobre un único repositorio de código, compartiendo asimismo un mismo tablero Kanban. Este enfoque ha requerido una coordinación constante tanto en la gestión del código como en la planificación y seguimiento de tareas.
 
 Las actividades de carácter grupal se han distribuido de manera equilibrada entre los dos equipos, garantizando una participación activa y conjunta en el conjunto global del proyecto. La comunicación entre equipos se ha desarrollado de forma abierta y bidireccional, manteniendo un contacto continuo entre todos los miembros con el objetivo de asegurar una coordinación eficaz y alineada con los objetivos comunes.
