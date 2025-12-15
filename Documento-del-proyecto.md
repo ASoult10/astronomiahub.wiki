@@ -20,7 +20,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- | 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
+[Soult Toscano, Alejandro](https://github.com/asoult10) | HH | 79 | +800 | 29 | 7 | Gestión de sesiones de usuarios | H |
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve | H (X)/M(Y)/L(Z) |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
@@ -63,7 +63,7 @@ En esta sección se detalla de manera individualizada la contribución de cada i
 ### Laura Pérez Franco
 
 ### Alejandro Soult Toscano
-
+Además de lo mencionado en la tabla superior, me he ocupado de gestionar el repositorio en GitHub, de crear las primeras issues planificadas obtenidas de uvlhub. Además, me he encargado de la gestión de plantillas, nombrado de ramas, y organización del equipo AstronomiaHub2. Igualmente, me he ocupado de crear y arrancar los dos despliegues en la plataforma Render, y de sus respectivas bases de datos en Filess.io, resolviendo y gestionando a su vez los problemas asociados. Por último, me he encargado de ayudar a los integrantes de mi equipo en casos de dudas o problemas.
 
 # Resumen Ejecutivo
 
