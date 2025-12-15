@@ -11,7 +11,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
+[Fernandez Limarquez, Iván](https://github.com/Izshin) | 51| 20| +1000| 31| 5| Sistema de recomendación de datasets | H |
 [Pérez Domínguez, María del Pino](https://github.com/mpino24) | 50 | 41| +800 | 15| 5 | Comentarios en datasets| L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
@@ -47,7 +47,7 @@ Además de mi Work Item, he estado trabajando junto con David en la issue grupal
 ### Óscar Menéndez Márquez
 
 ### Iván Fernández Limárquez
-
+Yo he hecho mi workitem, arreglado problemas medium que reportaba bandit relacionados a los timeout y he redactado el resumen ejecutivo.
 ### Lucía Ponce García de Sola
 
 ### David Valencia Toscano
