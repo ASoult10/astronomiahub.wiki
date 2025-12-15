@@ -192,6 +192,33 @@ El proyecto ha experimentado una reorganización y refactorización tanto del c�
 
 Por último, se ha reforzado la estrategia de testing y verificación, incorporando nuevas pruebas unitarias e integración continua para asegurar la calidad del software y la correcta evolución del sistema.
 
+### Justificación técnica: ignorancia de ciertos códigos Flake8
+
+En nuestro pipeline de CI se ha decidido **ignorar ciertos códigos de Flake8** al ejecutar el linting:
+
+flake8 app rosemary core --ignore=F821,F841,F811,E122,E501,F541,E712,W504
+
+
+La intención es permitir excepciones justificadas que no comprometan la robustez del código de producción, revisando periódicamente si estas reglas deben ajustarse.
+
+#### Motivo de cada código ignorado
+
+- **F821 – undefined name**: Se ignora en contextos donde se usan imports condicionales o referencias dinámicas que Flake8 no puede detectar correctamente.
+
+- **F841 – local variable assigned but never used**: Algunas variables se definen solo para pruebas, debug o documentación interna y no afectan al código de producción.
+
+- **F811 – redefinition of unused name**: Se permite redefinir funciones o variables en pruebas o scripts de ejemplo sin impacto en producción.
+
+- **E122 – continuation line under-indented**: Ignorado en casos donde la alineación particular de listas o argumentos mejora la legibilidad del código.
+
+- **E501 – line too long**: Se permite superar la longitud máxima en URLs, strings largos o ejemplos donde dividir líneas reduce la claridad.
+
+- **F541 – f-string is missing placeholders**: Se ignora en f-strings usadas como plantillas o para formateo dinámico en pruebas, donde aún no hay variables.
+
+- **E712 – comparison to True/False should be 'if cond is True'**: Se permite el uso explícito `== True` o `== False` en condiciones donde mejora la comprensión del flujo lógico.
+
+- **W504 – line break after binary operator**: Se ignora para priorizar la consistencia visual de expresiones largas, siguiendo la guía interna de estilo del proyecto.
+
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
