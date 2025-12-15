@@ -250,5 +250,5 @@ Actualmente, tras iniciar sesión, el usuario no dispone de información visible
 9. **Merge a main** una vez comprobado que el pipeline es correcto.
 10. Verificación automática del pipeline de **CI/CD**.
 
-### Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+### Conclusiones
+En el desarrollo de AstronomiaHub hemos trabajado de manera colaborativa, aprendiendo a coordinarnos como equipo y a repartir las tareas de forma eficaz. Durante el proyecto hemos creado una plataforma funcional para gestionar y compartir datasets astronómicos, mientras mejorábamos nuestra comunicación, planificación y resolución de problemas. Esta experiencia nos ha permitido aplicar lo aprendido en clase, consolidar nuestras habilidades prácticas y reflexionar sobre cómo seguir mejorando y evolucionando el sistema en el futuro.
