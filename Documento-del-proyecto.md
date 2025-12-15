@@ -58,7 +58,11 @@ Además de mi Work Item, he estado trabajando junto con David en la
 ### Lucía Ponce García de Sola
 
 ### David Valencia Toscano
+Durante el desarrollo de AstronomiaHub, he participado en diversas tareas adicionales a mi WI, entre las que destacan el desarrollo de la issue grupal New Datasets junto con mi compañera María y la preparación, configuración y corrección de los workflows de CI/CD, con especial énfasis en el workflow de Bandit, así como en la automatización de la creación de releases y tags, junto con mi compañero Eloy.
 
+En el contexto de la issue grupal, asumí parte del trabajo en sustitución de mi compañera Lucía, como consecuencia de una redistribución de las asignaciones del equipo.
+
+Más allá de las contribuciones estrictamente técnicas, quiero resaltar mi labor de coordinación del equipo AstronomiaHub-1, así como el mantenimiento de una comunicación constante con el equipo AstronomiaHub-2, especialmente en la puesta en común de avances y la resolución de problemas en colaboración con Alejandro.
 ### Eloy Sancho Cebrero
 
 ### Cynthia Castaño Juan
