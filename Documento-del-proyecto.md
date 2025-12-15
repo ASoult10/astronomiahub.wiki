@@ -57,7 +57,7 @@ En el contexto de la issue grupal, asumí parte del trabajo en sustitución de m
 
 Más allá de las contribuciones estrictamente técnicas, quiero resaltar mi labor de coordinación del equipo AstronomiaHub-1, así como el mantenimiento de una comunicación constante con el equipo AstronomiaHub-2, especialmente en la puesta en común de avances y la resolución de problemas en colaboración con Alejandro.
 ### Eloy Sancho Cebrero
-
+He realizado mi Work Item de búsqueda avanzada de datasets (incluyendo las pruebas correspondientes) y he participado tanto en arreglo y creación de workflows CI/CD como en el despliegue de AstronomiaHub en Docker.
 ### Cynthia Castaño Juan
 
 ### Julio García Barrena
