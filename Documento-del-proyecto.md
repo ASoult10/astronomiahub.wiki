@@ -20,7 +20,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- | 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Soult Toscano, Alejandro](https://github.com/asoult10) | HH | 79 | +800 | 29 | 7 | Gestión de sesiones de usuarios | H |
+[Soult Toscano, Alejandro](https://github.com/asoult10) | 55 | 79 | +800 | 29 | 7 | Gestión de sesiones de usuarios | H |
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve | H (X)/M(Y)/L(Z) |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
