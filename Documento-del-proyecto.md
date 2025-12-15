@@ -8,7 +8,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- | 
 [Castaño Juan, Cynthia](https://github.com/cyncasjua) | 53 | 53 | +1000 | 25 | II | Creación de API Key | M |
 [Miranda Caramé, Iana](https://github.com/ianamiranda) | 50 | 27 | +800 | 29 | 7 | Rate Limiting en Login | L |
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
+[García Barrena, Julio](https://github.com/juliogarciabarrena) | 50 | 13 | +1100 | 12 | 8 | Autenticación doble factor | H |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Pereira Campos, Macarena](https://github.com/macpercam15) | 52 | 28 | +1200 | 41 | 10 | Creación de roles para distintos permisos en la app | M |
 [Fernandez Limarquez, Iván](https://github.com/Izshin) | 51| 20| +1000| 31| 5| Sistema de recomendación de datasets | H |
