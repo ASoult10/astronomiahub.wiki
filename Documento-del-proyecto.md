@@ -50,7 +50,7 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ## Trabajo realizado por cada miembro
 En esta sección se detalla de manera individualizada la contribución de cada integrante del equipo al desarrollo del proyecto AstronomiaHub.
 ### María del Pino Pérez Domínguez
-Además de mi Work Item, he estado trabajando junto con David en la 
+Además de mi Work Item, he estado trabajando junto con David en la issue grupal New Datasets.
 ### Óscar Menéndez Márquez
 
 ### Iván Fernández Limárquez
