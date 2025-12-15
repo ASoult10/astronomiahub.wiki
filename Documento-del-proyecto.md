@@ -24,7 +24,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Pérez Domínguez, María del Pino](https://github.com/nombredeusuariodegithub) | HH | 41| +800 | ZZ | II | Descripción breve | H/M/L |
+[Pérez Domínguez, María del Pino](https://github.com/mpino24) | HH | 41| +800 | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
