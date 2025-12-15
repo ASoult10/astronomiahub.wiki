@@ -4,8 +4,6 @@ A lo largo del documento se describen los principales aspectos del proyecto, inc
 
 ## Indicadores del proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
-
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificultad
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- | 
 [Castaño Juan, Cynthia](https://github.com/cyncasjua) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
