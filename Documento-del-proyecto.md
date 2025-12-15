@@ -47,7 +47,7 @@ En esta sección se detalla de manera individualizada la contribución de cada i
 ### María del Pino Pérez Domínguez
 Además de mi Work Item, he estado trabajando junto con David en la issue grupal New Datasets.
 ### Óscar Menéndez Márquez
-
+Yo he hecho mi workitem (#70) ademas de los test obligatorios asociados a el. Ademas trabajé en la documentación del proyecto y ayude con la base de datos en una incidencia
 ### Iván Fernández Limárquez
 Yo he hecho mi work item, arreglado problemas medium que reportaba bandit relacionados a los timeout y he redactado el resumen ejecutivo, cambié un poco los seeder para que se pudiera probar mi work item.
 ### Lucía Ponce García de Sola
