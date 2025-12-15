@@ -2,10 +2,6 @@ El presente documento recoge de manera estructurada y sintética el trabajo real
 
 A lo largo del documento se describen los principales aspectos del proyecto, incluyendo los indicadores de esfuerzo y productividad, la organización y coordinación del trabajo en equipo, la integración con otros grupos, así como una descripción funcional y arquitectónica detallada del sistema. Asimismo, se presentan las decisiones técnicas adoptadas, las herramientas empleadas, la estrategia de calidad y testing, y el proceso de despliegue y evolución del software.
 
-El documento ha sido elaborado siguiendo criterios de rigor académico y profesional, cuidando tanto la claridad expositiva como la correcta estructuración de los contenidos mediante secciones y subsecciones claramente identificadas. Con el fin de facilitar su mantenimiento y actualización, se presenta en formato wiki y se aloja en un repositorio accesible, permitiendo la consulta de la versión más reciente en todo momento.
-
-Finalmente, este documento no solo pretende servir como memoria del trabajo realizado, sino también como referencia técnica y metodológica del sistema desarrollado, reflejando el aprendizaje adquirido en el ámbito del desarrollo colaborativo de software, la gestión de proyectos y la aplicación de buenas prácticas de Ingeniería del Software.
-
 ## Indicadores del proyecto
 
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
