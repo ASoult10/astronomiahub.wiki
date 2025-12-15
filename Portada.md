@@ -8,7 +8,7 @@
 | ------------- | ------------- |
 | [Castaño Juan, Cynthia](https://github.com/cyncasjua) | 10 |
 | [Fernández Limárquez, Iván](https://github.com/Izshin) | [1-10] |
-| [García Barrena, Julio](https://github.com/juliogarciabarrena) | [1-10] |
+| [García Barrena, Julio](https://github.com/juliogarciabarrena) | 10 |
 | [Menéndez Márquez, Oscar](https://github.com/oscarmenendezz) | 10 |
 | [Miranda Caramé, Iana](https://github.com/ianamiranda) | 10 |
 | [Pereira Campos, Macarena](http://github.com/macpercam15) | [1-10] |
