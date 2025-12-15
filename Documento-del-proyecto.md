@@ -194,7 +194,55 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 ### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+#### Ejercicio para AstronomíaHub 1:
+##### Aviso visual para datasets no publicados
+
+###### Propuesta de cambio
+Se propone añadir un aviso visual en la vista de detalle de un dataset que indique claramente cuando este todavía no ha sido publicado y, por tanto, no dispone de DOI. El objetivo es mejorar la usabilidad de AstronomiaHub informando al usuario del estado de publicación del dataset de forma clara y directa.
+
+###### Descripción del cambio
+Actualmente, cuando un dataset no ha sido publicado, la vista no muestra ninguna información explícita sobre este estado. El cambio consiste en mostrar un mensaje de advertencia en la página de visualización del dataset indicando que el dataset aún no ha sido publicado y que debe publicarse para obtener un DOI.
+
+###### Archivos afectados
+- `templates/dataset/view_dataset.html`
+
+###### Proceso de trabajo seguido
+1. Creación de una **issue** en el repositorio describiendo el cambio y los criterios de aceptación.
+2. Asignación de la issue a varios miembros del equipo.
+3. Creación de una **rama específica** para el cambio a partir de `trunk`.
+4. Implementación del aviso visual en el template correspondiente.
+5. Ejecución de la aplicación en local para verificar el correcto funcionamiento.
+6. Realización de **commit** con un mensaje descriptivo del cambio.
+7. **Push** de la rama al repositorio remoto.
+8. **Merge a trunk**
+8. Verificación automática del pipeline de **CI/CD**.
+9. **Merge a main** una vez comprobado que el pipeline es correcto.
+10. Verificación automática del pipeline de **CI/CD**.
+
+#### Ejercicio para AstronomíaHub 2:
+##### Visualización del rol del usuario tras iniciar sesión
+
+###### Propuesta de cambio
+Se propone mostrar en la página principal de AstronomiaHub un mensaje informativo que indique el correo electrónico del usuario autenticado y su rol dentro del sistema, con el fin de mejorar la claridad sobre el estado de sesión y los permisos del usuario.
+
+###### Descripción del cambio
+Actualmente, tras iniciar sesión, el usuario no dispone de información visible que indique con qué rol ha accedido a la plataforma. El cambio consiste en añadir un pequeño bloque informativo en la página principal que muestre el correo del usuario y su rol (por ejemplo, usuario, invitado o curador).
+
+###### Archivos afectados
+- `public/templates/index.html`
+
+###### Proceso de trabajo seguido
+1. Creación de una **issue** en el repositorio describiendo el cambio y los criterios de aceptación.
+2. Asignación de la issue a varios miembros del equipo.
+3. Creación de una **rama específica** para el cambio a partir de `trunk`.
+4. Implementación del aviso visual en el template correspondiente.
+5. Ejecución de la aplicación en local para verificar el correcto funcionamiento.
+6. Realización de **commit** con un mensaje descriptivo del cambio.
+7. **Push** de la rama al repositorio remoto.
+8. **Merge a trunk**
+8. Verificación automática del pipeline de **CI/CD**.
+9. **Merge a main** una vez comprobado que el pipeline es correcto.
+10. Verificación automática del pipeline de **CI/CD**.
 
 ### Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
