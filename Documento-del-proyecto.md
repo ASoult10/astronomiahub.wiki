@@ -63,7 +63,7 @@ He realizado mi Work Item de búsqueda avanzada de datasets (incluyendo las prue
 ### Cynthia Castaño Juan
 Además de mi workitem de creación de API keys, he implementado el CD en desarrollo y la parte del CI (formatters y arreglos). Además me ocupé de escribir el readme y de editar el video del funcionamiento de la web de astronomiahub2.
 ### Julio García Barrena
-
+Además de la implementación de mi work item de autenticación de doble factor, con sus respectivas pruebas y mejoras de interfaz, resolví fallos puntuales en la ejecución de CI y en la funcionalidad de edición de perfil. A esto último lo complementé con unos tests de regresión de locust, selenium y pytest. También me dediqué a investigar con dedicación junto a Iana y Eloy el mecanismo de despliegue de docker, más concretamente la versión con SSL.
 ### Iana Miranda Caramé
 
 ### Macarena Pereira Campos
