@@ -59,7 +59,7 @@ Más allá de las contribuciones estrictamente técnicas, quiero resaltar mi lab
 ### Eloy Sancho Cebrero
 He realizado mi Work Item de búsqueda avanzada de datasets (incluyendo las pruebas correspondientes) y he participado tanto en arreglo y creación de workflows CI/CD como en el despliegue de AstronomiaHub en Docker.
 ### Cynthia Castaño Juan
-
+Además de mi workitem de creación de API keys, he implementado el CD en desarrollo y la parte del CI.
 ### Julio García Barrena
 
 ### Iana Miranda Caramé
