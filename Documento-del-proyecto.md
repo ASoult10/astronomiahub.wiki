@@ -15,7 +15,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 [Pérez Domínguez, María del Pino](https://github.com/mpino24) | 50 | 41| +800 | 15| 5 | Comentarios en datasets| L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
+[Sancho Cebrero, Eloy](https://github.com/Eloy-SC) | 50 | 15 | +800 | 17 | 6 | Búsqueda avanzada de datasets | M |
 [Valencia Toscano, David](https://github.com/Davidvt04) | 55 | 82 | +700 | 25| 10 | Área personal para guardar modelos | M |
 [Soult Toscano, Alejandro](https://github.com/asoult10) | 55 | 79 | +800 | 29 | 7 | Gestión de sesiones de usuarios | H |
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve | H (X)/M(Y)/L(Z) |
