@@ -71,6 +71,10 @@ Además de la implementación de mi work item de autenticación de doble factor,
 Además de la implementación de mi work item de roles para la aplicación, he colaborado en la implementación de CD y me he encargado de redactar la Visión Global de la documentación. Asimismo, me he ocupado de corregir pequeños bugfixes de la aplicación.
 
 ### Laura Pérez Franco
+He desarrollado el Work Item #82 – Recover My Password, implementando la funcionalidad de recuperación de contraseña mediante envío de correos electrónicos con generación de tokens temporales, así como sus correspondientes pruebas unitarias y de Selenium.
+
+Además, he desarrollado junto con Iana la funcionalidad del Work Item Mandatory Fakenodo, incluyendo la creación del servicio simulado y su integración en el sistema para sustituir el uso de Zenodo durante el desarrollo y las pruebas.
+Por último, he realizado las pruebas unitarias de Fakenodo.
 
 ### Alejandro Soult Toscano
 Además de lo mencionado en la tabla superior, me he ocupado de gestionar el repositorio en GitHub, de crear las primeras issues planificadas obtenidas de uvlhub. Además, me he encargado de la gestión de plantillas, nombrado de ramas, y organización del equipo AstronomiaHub2. Igualmente, me he ocupado de crear y arrancar los dos despliegues en la plataforma Render, y de sus respectivas bases de datos en Filess.io, resolviendo y gestionando a su vez los problemas asociados. Por último, me he encargado de ayudar a los integrantes de mi equipo en casos de dudas o problemas.
