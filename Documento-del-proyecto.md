@@ -73,7 +73,7 @@ Además de lo mencionado en la tabla superior, me he ocupado de gestionar el rep
 
 # Resumen Ejecutivo
 
-## UVLHub: Plataforma de Gestión y Compartición de Datasets Científicos
+## AstronomiaHub: Plataforma de Gestión y Compartición de Datasets Astronómicos
 
 **Contexto y Motivación**
 
