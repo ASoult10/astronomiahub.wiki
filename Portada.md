@@ -13,7 +13,7 @@
 | [Miranda Caramé, Iana](https://github.com/ianamiranda) | [1-10] |
 | [Pereira Campos, Macarena](http://github.com/macpercam15) | [1-10] |
 | [Pérez Domínguez, María del Pino](https://github.com/mpino24) | 10 |
-| [Pérez Franco, Laura](https://github.com/Lauperfra) | [1-10] |
+| [Pérez Franco, Laura](https://github.com/Lauperfra) | 10 |
 | [Ponce García de Sola, Lucía](https://github.com/luciaponce-us) | [1-10] |
 | [Sancho Cebrero, Eloy](https://github.com/Eloy-SC) | [1-10] |
 | [Soult Toscano, Alejandro](https://github.com/ASoult10) | 10 |
