@@ -6,7 +6,7 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Castaño Juan, Cynthia](https://github.com/cyncasjua) | [1-10] |
+| [Castaño Juan, Cynthia](https://github.com/cyncasjua) | 10 |
 | [Fernández Limárquez, Iván](https://github.com/Izshin) | [1-10] |
 | [García Barrena, Julio](https://github.com/juliogarciabarrena) | [1-10] |
 | [Menéndez Márquez, Oscar](https://github.com/oscarmenendezz) | 10 |
