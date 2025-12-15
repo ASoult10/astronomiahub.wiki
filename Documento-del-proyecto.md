@@ -24,7 +24,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Pérez Domínguez, María del Pino](https://github.com/mpino24) | HH | 41| +800 | 15| II | Comentarios en datasets| L |
+[Pérez Domínguez, María del Pino](https://github.com/mpino24) | HH | 41| +800 | 15| 5 | Comentarios en datasets| L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
@@ -50,7 +50,7 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ## Trabajo realizado por cada miembro
 En esta sección se detalla de manera individualizada la contribución de cada integrante del equipo al desarrollo del proyecto AstronomiaHub.
 ### María del Pino Pérez Domínguez
-
+Además de mi Work Item, he estado trabajando junto con David en la 
 ### Óscar Menéndez Márquez
 
 ### Iván Fernández Limárquez
