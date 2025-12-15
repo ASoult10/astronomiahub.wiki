@@ -13,7 +13,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 [Pérez Franco, Laura](https://github.com/Lauperfra) | 50 | 17 | +700 | 18 | 13 | Recuperación de contraseña | L |
 [Fernandez Limarquez, Iván](https://github.com/Izshin) | 51| 20| +1000| 31| 5| Sistema de recomendación de datasets | H |
 [Pérez Domínguez, María del Pino](https://github.com/mpino24) | 50 | 41| +800 | 15| 5 | Comentarios en datasets| L |
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
+[Ponce García de Sola, Lucía](https://github.com/luciaponce-us) | 50 | 30 | +3485 | 83 | 5 | Ver perfiles de usuario | L |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Sancho Cebrero, Eloy](https://github.com/Eloy-SC) | 50 | 15 | +800 | 17 | 6 | Búsqueda avanzada de datasets | M |
 [Valencia Toscano, David](https://github.com/Davidvt04) | 55 | 82 | +700 | 25| 10 | Área personal para guardar modelos | M |
@@ -51,6 +51,7 @@ Además de mi Work Item, he estado trabajando junto con David en la issue grupal
 ### Iván Fernández Limárquez
 Yo he hecho mi work item, arreglado problemas medium que reportaba bandit relacionados a los timeout y he redactado el resumen ejecutivo, cambié un poco los seeder para que se pudiera probar mi work item.
 ### Lucía Ponce García de Sola
+He realizado mi work item (#6), View User Profile y sus tests asociados (#53), tanto unitarios como E2E con Selenium. Además, he realizado los tests del WI obligatorio New Datasets (#50), encontrando algunas incidencias. Solucioné un total de 2 incidencias: Una sobre el renderizado de datasets sin tags (#55) y otra sobre el borrado de archivos de un dataset (#81).
 
 ### David Valencia Toscano
 Durante el desarrollo de AstronomiaHub, he participado en diversas tareas adicionales a mi WI, entre las que destacan el desarrollo de la issue grupal New Datasets junto con mi compañera María y la preparación, configuración y corrección de los workflows de CI/CD, con especial énfasis en el workflow de Bandit, así como en la automatización de la creación de releases y tags, junto con mi compañero Eloy.
