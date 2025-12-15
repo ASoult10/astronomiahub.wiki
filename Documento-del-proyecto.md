@@ -18,7 +18,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 [Sancho Cebrero, Eloy](https://github.com/Eloy-SC) | 50 | 15 | +500 | 17 | 6 | Búsqueda avanzada de datasets | M |
 [Valencia Toscano, David](https://github.com/Davidvt04) | 55 | 82 | +700 | 25| 10 | Área personal para guardar modelos | M |
 [Soult Toscano, Alejandro](https://github.com/asoult10) | 55 | 79 | +800 | 29 | 7 | Gestión de sesiones de usuarios | H |
-**TOTAL** | **616** | **415** | **+11290** | **330** | **83** | Trabajo total del equipo | H (4) / M (4) / L (4)
+**TOTAL** | **616** | **415** | **+11290** | **330** | **82** | Trabajo total del equipo | H (4) / M (4) / L (4)
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
