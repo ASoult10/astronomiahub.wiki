@@ -1,16 +1,10 @@
-El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases. 
+El presente documento recoge de manera estructurada y sintética el trabajo realizado en el proyecto AstronomiaHub, desarrollado en el marco de la asignatura correspondiente durante el curso académico vigente. Su objetivo es ofrecer una visión global, rigurosa y coherente del sistema construido, del proceso de desarrollo seguido y de las contribuciones individuales y colectivas del equipo, en relación con los contenidos y metodologías abordados en clase.
 
-Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1, 2, o 3 mañana o tarde), curso académico, nombre del proyecto (seguir la política de nombres). Use este [[modelo de portada]] para el documento del proyecto y alójelo en su repositorio o en otro sitio accesible y que tenga posibilidad de verse el último momento de edicación. Puede usar el repositorio del proyecto usando para ello el lenguaje de [markdown](https://guides.github.com/features/mastering-markdown/) que ofrece github. En todo caso, debe ser un documento elaborado en formato [wiki]. 
+A lo largo del documento se describen los principales aspectos del proyecto, incluyendo los indicadores de esfuerzo y productividad, la organización y coordinación del trabajo en equipo, la integración con otros grupos, así como una descripción funcional y arquitectónica detallada del sistema. Asimismo, se presentan las decisiones técnicas adoptadas, las herramientas empleadas, la estrategia de calidad y testing, y el proceso de despliegue y evolución del software.
 
-Será un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
+El documento ha sido elaborado siguiendo criterios de rigor académico y profesional, cuidando tanto la claridad expositiva como la correcta estructuración de los contenidos mediante secciones y subsecciones claramente identificadas. Con el fin de facilitar su mantenimiento y actualización, se presenta en formato wiki y se aloja en un repositorio accesible, permitiendo la consulta de la versión más reciente en todo momento.
 
-Tenga en cuenta los siguientes aspectos: 
-
-* Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
-
-# Apartados del documento 
-
-El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
+Finalmente, este documento no solo pretende servir como memoria del trabajo realizado, sino también como referencia técnica y metodológica del sistema desarrollado, reflejando el aprendizaje adquirido en el ámbito del desarrollo colaborativo de software, la gestión de proyectos y la aplicación de buenas prácticas de Ingeniería del Software.
 
 ## Indicadores del proyecto
 
